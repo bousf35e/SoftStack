@@ -23,8 +23,43 @@
               "icon": "lucide-file",
               "title": "README"
             }
+          },
+          {
+            "id": "b777e8af05a35cb4",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "file:D:/GitProjects/EnglishLearning/单词背诵进度.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "单词背诵进度"
+            }
+          },
+          {
+            "id": "4c45e84fb1edd562",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "file:D:/GitProjects/Github/phonics-app/README.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "README"
+            }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -191,8 +226,10 @@
       "bases:新建数据库": false
     }
   },
-  "active": "d87374a40a0030f2",
+  "active": "4c45e84fb1edd562",
   "lastOpenFiles": [
+    "node.js",
+    "New folder",
     "file:D:/GitProjects/Github/learn-vim/zh-CN/chapter01.md",
     "vim/zh-CN/chapter01.md",
     "vim/zh-CN/plugins/surround.md",
