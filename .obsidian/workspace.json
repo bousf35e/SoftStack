@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "file:D:/GitProjects/Github/learn-vim/zh-CN/chapter01.md",
+                "file": "vim/README.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "chapter01"
+              "title": "README"
             }
           }
         ]
@@ -193,6 +193,8 @@
   },
   "active": "d87374a40a0030f2",
   "lastOpenFiles": [
+    "file:D:/GitProjects/Github/learn-vim/zh-CN/chapter01.md",
+    "vim/zh-CN/chapter01.md",
     "vim/zh-CN/plugins/surround.md",
     "vim/zh-CN/plugins/nerdtree.md",
     "vim/zh-CN/plugins/index.md",
@@ -214,7 +216,6 @@
     "vim/zh-CN/chapter04-demo.js",
     "vim/zh-CN/chapter03.md",
     "vim/zh-CN/chapter02.md",
-    "vim/zh-CN/chapter01.md",
     "vim/zh-CN",
     "vim/未命名.md",
     "vim/README.md",

@@ -6,8 +6,11 @@
 ## vim
 function vim
 {
-    & "C:\Program Files\Git\usr\bin\vim.exe"
+    & "C:\Program Files\Git\usr\bin\vim.exe" @argus
 }
 ```
+
+>[!warning] 警告
+>结尾加上 `@argus` 不然无法打开指定文件
 
 写下这段话是在 `2026年12月25日 12:37 AM` 
